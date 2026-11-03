@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Plz Hesap Silme</title>
+<meta name="description" content="Plz hesabını ve verilerini silme / Delete your Plz account and data.">
+<!-- G3 · marulas.github.io/plz/delete — Play "hesap silme URL'si". Statik tek dosya, harici script yok. Sıra ve kapsam:
+     supabase/functions/delete-account + 0028 delete_account(); metin uygulamadaki strings.xml settings_delete_* ile aynı. -->
+<style>
+:root{
+  --bg:#0B0B0E; --surface:#16161B; --surface2:#202028; --line:#2A2A33;
+  --text:#F4F2EE; --muted:#A9A7B0; --plz:#FF3B6B; --lime:#CCFF4D; --amber:#FFB23E;
+  --ph-bg:#FFB23E; --ph-text:#0B0B0E;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 64px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 0 18px;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:28px;letter-spacing:-1px;color:var(--text);text-decoration:none}
+.brand span{color:var(--plz)}
+nav.lang{display:flex;gap:6px}
+nav.lang a{display:inline-block;padding:6px 12px;border-radius:999px;border:1px solid var(--line);color:var(--text);
+  text-decoration:none;font-weight:600;font-size:14px}
+nav.lang a:hover,nav.lang a:focus{border-color:var(--plz)}
+h1{font-size:30px;line-height:1.15;letter-spacing:-.5px;margin:28px 0 6px}
+h2{font-size:21px;line-height:1.25;margin:34px 0 10px}
+h3{font-size:17px;margin:20px 0 6px}
+.meta{color:var(--muted);font-size:14px;margin:0 0 18px}
+a{color:var(--plz)}
+ul,ol{padding-left:22px}
+li{margin:5px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:14px 0}
+.card p:first-child{margin-top:0}.card p:last-child{margin-bottom:0}
+.card.warn{border-color:var(--amber)}
+.card.warn strong{color:var(--amber)}
+.ids{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0}
+.ids dt{color:var(--muted)}
+.ids dd{margin:0;font-weight:700}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding:10px 12px 10px 52px;background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:8px 0}
+.steps li::before{content:counter(s);position:absolute;left:12px;top:9px;width:28px;height:28px;border-radius:50%;background:var(--plz);color:#0B0B0E;
+  font-weight:800;text-align:center;line-height:28px}
+.btn{display:inline-block;background:var(--plz);color:#0B0B0E;font-weight:800;text-decoration:none;padding:12px 18px;border-radius:999px;margin:6px 0}
+.tbl{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+@media (max-width:599px){
+  table,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  tr{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:10px 0}
+  tr td{border:0;padding:3px 0}
+  tr td:first-child{font-weight:700;font-size:15.5px;padding-bottom:4px}
+  td[data-label]:not(:first-child)::before{content:attr(data-label);display:block;color:var(--muted);font-size:11.5px;
+    font-weight:600;text-transform:uppercase;letter-spacing:.4px}
+}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.4px;background:var(--surface)}
+mark.ph{background:var(--ph-bg);color:var(--ph-text);padding:0 4px;border-radius:4px;font-weight:700}
+code{font:13.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--surface2);padding:1px 5px;border-radius:5px}
+hr.lang-sep{border:0;border-top:2px dashed var(--line);margin:56px 0 0}
+footer{color:var(--muted);font-size:13px;margin-top:40px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="#tr">plz<span>.</span></a>
+  <nav class="lang" aria-label="Dil / Language"><a href="#tr" hreflang="tr">TR</a><a href="#en" hreflang="en">EN</a></nav>
+</header>
+
+<!-- ============================ TÜRKÇE ============================ -->
+<main id="tr" lang="tr">
+<h1>Plz hesabını ve verilerini sil</h1>
+<div class="card">
+<dl class="ids">
+<dt>Uygulama</dt><dd>Plz</dd>
+<dt>Geliştirici</dt><dd><mark class="ph">[[GELİŞTİRİCİ ADI — Google Play'deki ile birebir]]</mark></dd>
+<dt>Destek</dt><dd><a href="mailto:muhammedmarufulas@gmail.com">muhammedmarufulas@gmail.com</a></dd>
+</dl>
+</div>
+
+<div class="card warn">
+<p><strong>Pro aboneliğin varsa önce iptal et.</strong> Hesabını silmek Google Play'deki aboneliği durdurmaz, ödeme devam eder. Google Play Store → profil simgen → Ödemeler ve abonelikler → Abonelikler → Plz → Aboneliği iptal et.</p>
+</div>
+
+<h2>Uygulamadan silme (en hızlısı)</h2>
+<ol class="steps">
+<li>Plz'yi aç, alttaki <strong>Ben</strong> sekmesine geç.</li>
+<li><strong>⚙</strong> düğmesiyle <strong>Ayarlar</strong>'ı aç.</li>
+<li><strong>HESAP</strong> bölümünde <strong>Hesabı sil</strong>'e dokun.</li>
+<li>Açılan pencerede <strong>Hesabımı sil</strong>'e dokun.</li>
+</ol>
+<p>Silme hemen yapılır, birkaç saniye sürer ve geri alınamaz. "Hesap silinemedi, tekrar dene" görürsen bağlantını kontrol edip tekrar dene; işlem güvenle tekrarlanabilir. Sonunda telefonundaki kilitler kalkar ve uygulama ilk ekrana döner.</p>
+
+<h2>Uygulama olmadan silme isteği</h2>
+<p>Uygulamayı kaldırdıysan ya da açamıyorsan yeniden kurmana gerek yok. Bize e-posta gönder:</p>
+<p><a class="btn" href="mailto:muhammedmarufulas@gmail.com?subject=Hesap%20silme%20iste%C4%9Fi">muhammedmarufulas@gmail.com adresine yaz</a></p>
+<ul>
+<li><strong>Konu:</strong> Hesap silme isteği</li>
+<li><strong>Gönderen:</strong> Plz'ye giriş yaptığın <strong>Google hesabının e-posta adresi</strong> (kimliğini bu adresle doğrularız; başka adresten yazarsan o adrese doğrulama için yanıt veririz).</li>
+<li><strong>İçerik:</strong> Plz'deki adın ve, varsa, pact'inin adı. Yalnız bazı verilerin silinmesini istiyorsan (ör. analitik verileri) hangileri olduğunu yaz.</li>
+<li>Şifre, kart bilgisi ya da kimlik belgesi <strong>gönderme</strong>; istemeyiz.</li>
+</ul>
+<p>İsteğini aldığımızı yanıtlarız ve hesabını <mark class="ph">[[SÜRE — öneri: en geç 30 gün; KVKK m.13]]</mark> içinde, uygulamadaki silmeyle aynı kapsamda sileriz.</p>
+
+<h2>Ne silinir</h2>
+<ul>
+<li>Hesabın ve giriş kaydın (Google e-posta adresin dahil), adın, profil fotoğrafın, durumun.</li>
+<li>Kilitlediğin uygulamalar, limitlerin ve gün gün kullanım kayıtların, canlı durumun.</li>
+<li>İzin isteklerin ve notları, yalvarma selfie'lerin, şartların ve kanıt fotoğraf/videoların, yakalanma selfie'lerin ve yakalama kayıtların.</li>
+<li>Bıraktığın ve sana bırakılan kilit notları, engellerin, haftalık istatistik satırların, davet kayıtların, bildirim anahtarın.</li>
+<li>Pact olay akışındaki kendi olayların. Kurduğun pact'ler en eski üyeye geçer; pact'te yalnızsan pact silinir. Kurduğun Masa'lar başka oyuncuya geçer; süren bir oyundan çıkmış sayılırsın.</li>
+</ul>
+
+<h2>Ne kalır, ne kadar süre</h2>
+<div class="tbl"><table>
+<thead><tr><th>Kalan</th><th>Neden</th><th>Süre</th></tr></thead>
+<tbody>
+<tr><td data-label="Kalan">Arkadaşlarının kayıtlarında yalnız rastgele kullanıcı numaran (adın yok; "Silinmiş hesap" görünür): arkadaşlarına bağışladığın ya da onlara verdiğin dakikalar, haftalık kartlardaki sayılar ve rozetler</td><td data-label="Neden">Arkadaşlarının geçmişi ve skorları bozulmasın</td><td data-label="Süre">O pact ya da kayıt durdukça</td></tr>
+<tr><td data-label="Kalan">Pact'lerinde "bir hesap silindi" olayı</td><td data-label="Neden">Arkadaşların ne olduğunu görsün</td><td data-label="Süre">Pact durdukça</td></tr>
+<tr><td data-label="Kalan">Gönderdiğin şikayetler (adın olmadan)</td><td data-label="Neden">Kötüye kullanımla mücadele</td><td data-label="Süre"><mark class="ph">[[ŞİKAYET SAKLAMA SÜRESİ]]</mark></td></tr>
+<tr><td data-label="Kalan">Abonelik olay günlüğü (kullanıcı numarası, olay türü, zaman) ve RevenueCat'teki abonelik kaydı</td><td data-label="Neden">Ödeme kayıtları, yasal yükümlülük</td><td data-label="Süre"><mark class="ph">[[SÜRE]]</mark>; RevenueCat kaydının silinmesini e-postayla isteyebilirsin</td></tr>
+<tr><td data-label="Kalan">Analitik olayları (PostHog) ve çökme raporları (Crashlytics): yalnız rastgele kullanıcı numarasıyla, ad/e-posta/fotoğraf yok</td><td data-label="Neden">Otomatik silinmez</td><td data-label="Süre"><mark class="ph">[[POSTHOG / CRASHLYTICS SÜRESİ]]</mark>; e-postayla istersen sileriz</td></tr>
+<tr><td data-label="Kalan">Son 24 saatteki fotoğrafların, arkadaşlarının telefonundaki widget önbelleğinde</td><td data-label="Neden">Telefonlarında yerel kopya</td><td data-label="Süre">En çok 24 saat (widget yenilenince)</td></tr>
+<tr><td data-label="Kalan">Sunucu teknik kayıtları (IP, zaman)</td><td data-label="Neden">Güvenlik ve hata ayıklama</td><td data-label="Süre"><mark class="ph">[[SUPABASE LOG SÜRESİ]]</mark></td></tr>
+</tbody></table></div>
+<p>Hakkında yapılmış şikayetlerdeki içerik kopyası silinir. Yalvarma, şart ve yakalanma fotoğraf/videoları hesabını silmesen de 24 saat sonra uygulamadan kalkar. <mark class="ph">[[DEPODAKİ DOSYALARIN FİZİKSEL SİLİNMESİ — functions/purge yazılınca netleşecek]]</mark></p>
+<p>Ayrıntılar: <a href="https://marulas.github.io/plz/privacy">Gizlilik Politikası</a>.</p>
+</main>
+
+<hr class="lang-sep">
+
+<!-- ============================ ENGLISH ============================ -->
+<main id="en" lang="en">
+<h1>Delete your Plz account and data</h1>
+<div class="card">
+<dl class="ids">
+<dt>App</dt><dd>Plz</dd>
+<dt>Developer</dt><dd><mark class="ph">[[DEVELOPER NAME — exactly as on Google Play]]</mark></dd>
+<dt>Support</dt><dd><a href="mailto:muhammedmarufulas@gmail.com">muhammedmarufulas@gmail.com</a></dd>
+</dl>
+</div>
+
+<div class="card warn">
+<p><strong>Have Pro? Cancel it first.</strong> Deleting your account does not stop your Google Play subscription; you will keep being charged. Google Play Store → your profile icon → Payments &amp; subscriptions → Subscriptions → Plz → Cancel subscription.</p>
+</div>
+
+<h2>Delete in the app (fastest)</h2>
+<ol class="steps">
+<li>Open Plz and go to the <strong>Me</strong> tab at the bottom.</li>
+<li>Tap <strong>⚙</strong> to open <strong>Settings</strong>.</li>
+<li>Under <strong>ACCOUNT</strong>, tap <strong>Delete account</strong>.</li>
+<li>In the dialog, tap <strong>Delete my account</strong>.</li>
+</ol>
+<p>Deletion happens immediately, takes a few seconds and cannot be undone. If you see an error, check your connection and try again; retrying is safe. Afterwards the locks on your phone are removed and the app returns to the start screen.</p>
+
+<h2>Request deletion without the app</h2>
+<p>If you uninstalled the app or cannot open it, you do not need to reinstall it. Email us:</p>
+<p><a class="btn" href="mailto:muhammedmarufulas@gmail.com?subject=Account%20deletion%20request">Email muhammedmarufulas@gmail.com</a></p>
+<ul>
+<li><strong>Subject:</strong> Account deletion request</li>
+<li><strong>From:</strong> the <strong>Google account email address</strong> you signed in to Plz with (we verify you through it; if you write from another address, we will reply to that address to verify).</li>
+<li><strong>Body:</strong> your name in Plz and, if you have one, your pact's name. If you only want some data deleted (e.g. analytics data), say which.</li>
+<li>Do <strong>not</strong> send passwords, card details or ID documents; we never ask for them.</li>
+</ul>
+<p>We confirm receipt and delete your account within <mark class="ph">[[PERIOD — suggested: 30 days at most]]</mark>, with the same scope as in-app deletion.</p>
+
+<h2>What is deleted</h2>
+<ul>
+<li>Your account and sign-in record (including your Google email address), name, profile photo and status.</li>
+<li>Your locked apps, limits, daily usage records and live status.</li>
+<li>Your requests and notes, begging selfies, tasks and proof photos/videos, caught selfies and catch records.</li>
+<li>Lock notes you left and received, your blocks, weekly stat rows, invite records and push token.</li>
+<li>Your own events in pact feeds. Pacts you created pass to the longest-standing member, or are deleted if you were alone. Masa games you hosted pass to another player; you leave any game in progress.</li>
+</ul>
+
+<h2>What is kept, and for how long</h2>
+<div class="tbl"><table>
+<thead><tr><th>Kept</th><th>Why</th><th>How long</th></tr></thead>
+<tbody>
+<tr><td data-label="Kept">Only your random user ID inside your friends' records (no name; shown as "Deleted account"): minutes you donated or granted to friends, numbers and badges on weekly cards</td><td data-label="Why">So your friends' history and scores stay intact</td><td data-label="How long">As long as that pact or record exists</td></tr>
+<tr><td data-label="Kept">An "an account was deleted" event in your pacts</td><td data-label="Why">So your friends know what happened</td><td data-label="How long">As long as the pact exists</td></tr>
+<tr><td data-label="Kept">Reports you sent (without your name)</td><td data-label="Why">Fighting abuse</td><td data-label="How long"><mark class="ph">[[REPORT RETENTION]]</mark></td></tr>
+<tr><td data-label="Kept">Subscription event log (user ID, event type, time) and the subscription record at RevenueCat</td><td data-label="Why">Payment records, legal obligations</td><td data-label="How long"><mark class="ph">[[PERIOD]]</mark>; you can ask by email for the RevenueCat record to be deleted</td></tr>
+<tr><td data-label="Kept">Analytics events (PostHog) and crash reports (Crashlytics), keyed only by your random user ID, with no name/email/photos</td><td data-label="Why">Not deleted automatically</td><td data-label="How long"><mark class="ph">[[POSTHOG / CRASHLYTICS RETENTION]]</mark>; we delete them if you ask by email</td></tr>
+<tr><td data-label="Kept">Photos from the last 24 hours in the widget cache on your friends' phones</td><td data-label="Why">Local copy on their phones</td><td data-label="How long">Up to 24 hours (until the widget refreshes)</td></tr>
+<tr><td data-label="Kept">Server technical logs (IP, time)</td><td data-label="Why">Security and debugging</td><td data-label="How long"><mark class="ph">[[SUPABASE LOG RETENTION]]</mark></td></tr>
+</tbody></table></div>
+<p>Content copies in reports about you are deleted. Begging, task and caught photos/videos leave the app after 24 hours even if you keep your account. <mark class="ph">[[PHYSICAL DELETION OF STORED FILES — to be confirmed once functions/purge ships]]</mark></p>
+<p>More: <a href="https://marulas.github.io/plz/privacy">Privacy Policy</a>.</p>
+</main>
+
+<footer>Plz · <a href="#tr">TR</a> · <a href="#en">EN</a> · <a href="https://marulas.github.io/plz/privacy">marulas.github.io/plz/privacy</a> · <a href="https://marulas.github.io/plz/terms">Kullanım şartları / Terms</a> · <a href="mailto:muhammedmarufulas@gmail.com">muhammedmarufulas@gmail.com</a></footer>
+</div>
+</body>
+</html>
