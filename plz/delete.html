@@ -77,7 +77,7 @@ footer{color:var(--muted);font-size:13px;margin-top:40px}
 <div class="card">
 <dl class="ids">
 <dt>Uygulama</dt><dd>Plz</dd>
-<dt>Geliştirici</dt><dd><mark class="ph">[[GELİŞTİRİCİ ADI — Google Play'deki ile birebir]]</mark></dd>
+<dt>Geliştirici</dt><dd>Muhammed Maruf Ulaş (Marulas Studio)</dd>
 <dt>Destek</dt><dd><a href="mailto:muhammedmarufulas@gmail.com">muhammedmarufulas@gmail.com</a></dd>
 </dl>
 </div>
@@ -104,7 +104,7 @@ footer{color:var(--muted);font-size:13px;margin-top:40px}
 <li><strong>İçerik:</strong> Plz'deki adın ve, varsa, pact'inin adı. Yalnız bazı verilerin silinmesini istiyorsan (ör. analitik verileri) hangileri olduğunu yaz.</li>
 <li>Şifre, kart bilgisi ya da kimlik belgesi <strong>gönderme</strong>; istemeyiz.</li>
 </ul>
-<p>İsteğini aldığımızı yanıtlarız ve hesabını <mark class="ph">[[SÜRE — öneri: en geç 30 gün; KVKK m.13]]</mark> içinde, uygulamadaki silmeyle aynı kapsamda sileriz.</p>
+<p>İsteğini aldığımızı yanıtlarız ve hesabını en geç 30 gün içinde, uygulamadaki silmeyle aynı kapsamda sileriz.</p>
 
 <h2>Ne silinir</h2>
 <ul>
@@ -121,13 +121,13 @@ footer{color:var(--muted);font-size:13px;margin-top:40px}
 <tbody>
 <tr><td data-label="Kalan">Arkadaşlarının kayıtlarında yalnız rastgele kullanıcı numaran (adın yok; "Silinmiş hesap" görünür): arkadaşlarına bağışladığın ya da onlara verdiğin dakikalar, haftalık kartlardaki sayılar ve rozetler</td><td data-label="Neden">Arkadaşlarının geçmişi ve skorları bozulmasın</td><td data-label="Süre">O pact ya da kayıt durdukça</td></tr>
 <tr><td data-label="Kalan">Pact'lerinde "bir hesap silindi" olayı</td><td data-label="Neden">Arkadaşların ne olduğunu görsün</td><td data-label="Süre">Pact durdukça</td></tr>
-<tr><td data-label="Kalan">Gönderdiğin şikayetler (adın olmadan)</td><td data-label="Neden">Kötüye kullanımla mücadele</td><td data-label="Süre"><mark class="ph">[[ŞİKAYET SAKLAMA SÜRESİ]]</mark></td></tr>
-<tr><td data-label="Kalan">Abonelik olay günlüğü (kullanıcı numarası, olay türü, zaman) ve RevenueCat'teki abonelik kaydı</td><td data-label="Neden">Ödeme kayıtları, yasal yükümlülük</td><td data-label="Süre"><mark class="ph">[[SÜRE]]</mark>; RevenueCat kaydının silinmesini e-postayla isteyebilirsin</td></tr>
-<tr><td data-label="Kalan">Analitik olayları (PostHog) ve çökme raporları (Crashlytics): yalnız rastgele kullanıcı numarasıyla, ad/e-posta/fotoğraf yok</td><td data-label="Neden">Otomatik silinmez</td><td data-label="Süre"><mark class="ph">[[POSTHOG / CRASHLYTICS SÜRESİ]]</mark>; e-postayla istersen sileriz</td></tr>
+<tr><td data-label="Kalan">Gönderdiğin şikayetler</td><td data-label="Neden">Kötüye kullanımla mücadele</td><td data-label="Süre">Anonim kalır: seninle bağı silinir</td></tr>
+<tr><td data-label="Kalan">Abonelik olay günlüğü (kullanıcı numarası, olay türü, zaman) ve RevenueCat'teki abonelik kaydı</td><td data-label="Neden">Ödeme kayıtlarının tutarlılığı</td><td data-label="Süre">Silme talebinden sonra en geç 30 gün içinde kalıcı silinir</td></tr>
+<tr><td data-label="Kalan">Analitik olayları (PostHog) ve çökme raporları (Crashlytics): yalnız rastgele kullanıcı numarasıyla, ad/e-posta/fotoğraf yok</td><td data-label="Neden">Uygulamayı ölçmek, çökmeleri düzeltmek</td><td data-label="Süre">En fazla 12 ay; e-postayla istersen daha önce sileriz</td></tr>
 <tr><td data-label="Kalan">Son 24 saatteki fotoğrafların, arkadaşlarının telefonundaki widget önbelleğinde</td><td data-label="Neden">Telefonlarında yerel kopya</td><td data-label="Süre">En çok 24 saat (widget yenilenince)</td></tr>
-<tr><td data-label="Kalan">Sunucu teknik kayıtları (IP, zaman)</td><td data-label="Neden">Güvenlik ve hata ayıklama</td><td data-label="Süre"><mark class="ph">[[SUPABASE LOG SÜRESİ]]</mark></td></tr>
+<tr><td data-label="Kalan">Sunucu teknik kayıtları (IP, zaman)</td><td data-label="Neden">Güvenlik ve hata ayıklama</td><td data-label="Süre">En fazla 7 gün</td></tr>
 </tbody></table></div>
-<p>Hakkında yapılmış şikayetlerdeki içerik kopyası silinir. Yalvarma, şart ve yakalanma fotoğraf/videoları hesabını silmesen de 24 saat sonra uygulamadan kalkar. <mark class="ph">[[DEPODAKİ DOSYALARIN FİZİKSEL SİLİNMESİ — functions/purge yazılınca netleşecek]]</mark></p>
+<p>Hakkında yapılmış şikayetlerdeki içerik kopyası silinir. Yalvarma, şart ve yakalanma fotoğraf/videoları hesabını silmesen de 24 saat sonra uygulamadan kalkar. Silme talebinden sonra, depodaki dosyalar ve yedekler dahil, hesap verilerinin tüm kopyaları en geç 30 gün içinde kalıcı olarak silinir.</p>
 <p>Ayrıntılar: <a href="https://marulas.github.io/plz/privacy">Gizlilik Politikası</a>.</p>
 </main>
 
@@ -139,7 +139,7 @@ footer{color:var(--muted);font-size:13px;margin-top:40px}
 <div class="card">
 <dl class="ids">
 <dt>App</dt><dd>Plz</dd>
-<dt>Developer</dt><dd><mark class="ph">[[DEVELOPER NAME — exactly as on Google Play]]</mark></dd>
+<dt>Developer</dt><dd>Muhammed Maruf Ulaş (Marulas Studio)</dd>
 <dt>Support</dt><dd><a href="mailto:muhammedmarufulas@gmail.com">muhammedmarufulas@gmail.com</a></dd>
 </dl>
 </div>
@@ -166,7 +166,7 @@ footer{color:var(--muted);font-size:13px;margin-top:40px}
 <li><strong>Body:</strong> your name in Plz and, if you have one, your pact's name. If you only want some data deleted (e.g. analytics data), say which.</li>
 <li>Do <strong>not</strong> send passwords, card details or ID documents; we never ask for them.</li>
 </ul>
-<p>We confirm receipt and delete your account within <mark class="ph">[[PERIOD — suggested: 30 days at most]]</mark>, with the same scope as in-app deletion.</p>
+<p>We confirm receipt and delete your account within 30 days at most, with the same scope as in-app deletion.</p>
 
 <h2>What is deleted</h2>
 <ul>
@@ -183,13 +183,13 @@ footer{color:var(--muted);font-size:13px;margin-top:40px}
 <tbody>
 <tr><td data-label="Kept">Only your random user ID inside your friends' records (no name; shown as "Deleted account"): minutes you donated or granted to friends, numbers and badges on weekly cards</td><td data-label="Why">So your friends' history and scores stay intact</td><td data-label="How long">As long as that pact or record exists</td></tr>
 <tr><td data-label="Kept">An "an account was deleted" event in your pacts</td><td data-label="Why">So your friends know what happened</td><td data-label="How long">As long as the pact exists</td></tr>
-<tr><td data-label="Kept">Reports you sent (without your name)</td><td data-label="Why">Fighting abuse</td><td data-label="How long"><mark class="ph">[[REPORT RETENTION]]</mark></td></tr>
-<tr><td data-label="Kept">Subscription event log (user ID, event type, time) and the subscription record at RevenueCat</td><td data-label="Why">Payment records, legal obligations</td><td data-label="How long"><mark class="ph">[[PERIOD]]</mark>; you can ask by email for the RevenueCat record to be deleted</td></tr>
-<tr><td data-label="Kept">Analytics events (PostHog) and crash reports (Crashlytics), keyed only by your random user ID, with no name/email/photos</td><td data-label="Why">Not deleted automatically</td><td data-label="How long"><mark class="ph">[[POSTHOG / CRASHLYTICS RETENTION]]</mark>; we delete them if you ask by email</td></tr>
+<tr><td data-label="Kept">Reports you sent</td><td data-label="Why">Fighting abuse</td><td data-label="How long">They stay anonymous: the link to you is removed</td></tr>
+<tr><td data-label="Kept">Subscription event log (user ID, event type, time) and the subscription record at RevenueCat</td><td data-label="Why">Consistent payment records</td><td data-label="How long">Permanently deleted within 30 days of the deletion request</td></tr>
+<tr><td data-label="Kept">Analytics events (PostHog) and crash reports (Crashlytics), keyed only by your random user ID, with no name/email/photos</td><td data-label="Why">Measuring the app, fixing crashes</td><td data-label="How long">At most 12 months; we delete them sooner if you ask by email</td></tr>
 <tr><td data-label="Kept">Photos from the last 24 hours in the widget cache on your friends' phones</td><td data-label="Why">Local copy on their phones</td><td data-label="How long">Up to 24 hours (until the widget refreshes)</td></tr>
-<tr><td data-label="Kept">Server technical logs (IP, time)</td><td data-label="Why">Security and debugging</td><td data-label="How long"><mark class="ph">[[SUPABASE LOG RETENTION]]</mark></td></tr>
+<tr><td data-label="Kept">Server technical logs (IP, time)</td><td data-label="Why">Security and debugging</td><td data-label="How long">At most 7 days</td></tr>
 </tbody></table></div>
-<p>Content copies in reports about you are deleted. Begging, task and caught photos/videos leave the app after 24 hours even if you keep your account. <mark class="ph">[[PHYSICAL DELETION OF STORED FILES — to be confirmed once functions/purge ships]]</mark></p>
+<p>Content copies in reports about you are deleted. Begging, task and caught photos/videos leave the app after 24 hours even if you keep your account. After a deletion request, all copies of your account data, including stored files and backups, are permanently deleted within 30 days at the latest.</p>
 <p>More: <a href="https://marulas.github.io/plz/privacy">Privacy Policy</a>.</p>
 </main>
 
